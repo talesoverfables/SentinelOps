@@ -1,4 +1,4 @@
-# CloudSentinel
+# SentineelOps
 
 A DevSecOps gate: scan pushes to `main` and pull requests with Semgrep + Trivy, decide with a policy engine, block unsafe deployments, and deploy passing trusted builds to local Kubernetes (Docker Desktop).
 
